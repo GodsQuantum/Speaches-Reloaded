@@ -18,6 +18,9 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 3
+    # Dockerfile.patch reuses a locally qualified image, not a Docker Hub package.
+    ignore:
+      - dependency-name: "cloud9/vulkan-ctc-aligner"
   - package-ecosystem: "pip"
     directory: "/vulkan-aligner"
     schedule:
